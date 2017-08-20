@@ -3,5 +3,5 @@ Welcome to the dynamicConfig wiki!
 实时变更配置
 承载高并发
 无单点
-内在数据库
+内置数据库（未实现）
 数据持久化
